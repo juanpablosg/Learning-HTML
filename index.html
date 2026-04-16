@@ -1,106 +1,202 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="name" content="Juan Pablo Sanchez Gonzalez" />
-    <meta name="description" content="This page contains my HTML learnings" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="name" content="Juan Pablo Sanchez Gonzalez">
+    <meta name="description" content="This page contains my HTML learnings">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Exercise</title>
-    <link rel="icon" href="html5.png" type="image/x-icon" />
-    <link rel="stylesheet" href="main.css" type="text/css" />
+    <link rel="icon" href="html5.png" type="image/x-icon">
+    <link rel="stylesheet" href="main.css" type="text/css">
   </head>
 
   <body>
-    <h1>My Goals for the Year</h1>
+    <header>
+      <h1>My Goals for the Year</h1>
+      <nav aria-label="primary-navigation">
+        <ul>
+          <li><a href="#html">I'm ready to learn HTML!</a></li>
+          <li><a href="#vacation">I Am also Planning a Vacation</a></li>
+        </ul>
+      </nav>
+    </header>
 
-    <hr />
+    <hr>
 
-    <nav>
-      <ul>
-        <li><a href="#html">I'm ready to learn HTML!</a></li>
-        <li><a href="#vacation">I Am also Planning a Vacation</a></li>
-      </ul>
-    </nav>
-
-    <hr />
-
-    <section id="html">
-      <h2>I'm ready to learn HTML!</h2>
-      <p>This is a practice webpage!</p>
-      <img
-        src="./img/html_logo_300x300.png"
-        alt="HTML logo"
-        title="This is an HTML logo."
-        width="300"
-        height="300"
-      />
-
-      <h3>My daily schedule</h3>
-      <p>Let me tell you how my schedule looks like.</p>
-      <ol>
-        <li>...I learn more about web dev.</li>
-        <li>...I plan out a vacation.</li>
-        <li>
-          ...I use resources from
-          <abbr title="Mozilla Developer Network">
-            <a href="https://developer.mozilla.org">MDN</a></abbr
-          >.
-        </li>
-      </ol>
-    </section>
-
-    <hr />
-
-    <section id="vacation">
-      <h2>I Am also Planning a Vacation</h2>
-
-      <p>I've been working really hard and I <em>really need a getaway.</em></p>
-      <p>
-        I live in <abbr title="México">MX.</abbr>, so I want to visit a beach.
-      </p>
-
-      <!-- TODO: Add more places-->
-
-      <h3>Places I'd like to visit.</h3>
-      <ul>
-        <li>
-          <p>I've heard they have good beaches in the Caribbean.</p>
+    <main>
+      <article id="html">
+        <h2>I'm ready to learn HTML!</h2>
+        <p>This is a practice webpage!</p>
+        <section>
+          <h3>HTML5</h3>
           <img
-            src="./img/caribbean.jpg"
-            alt="A caribbean image"
-            title="This is a caribbean beach"
-            width="400"
-            height="225"
-            loading="lazy"
-          />
-        </li>
-        <li>
-          <p>I've heard good things about going here:</p>
-          <address>
-            This is margareit island in Cancun. <br />
-            Margaretita 3400, <br />
-            Jalisco, Zapopan. <br />
-          </address>
-        </li>
-      </ul>
+            src="./img/html_logo_300x300.png"
+            alt="HTML logo"
+            title="This is an HTML logo."
+            width="300"
+            height="300"
+        >
+          <figure>
+            <figcaption>An example of HTML5 code</figcaption>
+            <p>
+              <code>&lt;h1&gt;Hello World!&lt;/h1&gt;</code>
+            </p>
+          </figure>
+        </section>
+        <section>
+          <h3>My daily schedule</h3>
+          <p>Let me tell you how my schedule looks like.</p>
+          <ol>
+            <li>...I learn more about web dev.</li>
+            <li>...I plan out a vacation.</li>
+            <li>
+              ...I use resources from
+              <abbr title="Mozilla Developer Network">
+                <a href="https://developer.mozilla.org">MDN</a></abbr
+              >.
+            </li>
+          </ol>
+          <aside>
+            <details>
+              <summary>
+                Guess the <mark>number of hours</mark> I code per day.
+              </summary>
+              <p>
+                I start at <time datetime="08:00">8 am</time> and I write code
+                for <time datetime="PT3H">3 hours</time> every morning.
+              </p>
+            </details>
+          </aside>
+          <br>
+          <table>
+            <caption>My Daily Scheudle</caption>
+            <thead>
+              <tr>
+                <th>&nbsp;</th>
+                <th scope="col">Time</th>
+                <th scope="col">Activity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Morning</th>
+                <td>
+                  <time datetime="08:00">8am</time>-<time datetime="11:00">11am</time>
+                </td>
+                <td>Write Code</td>
+              </tr>
+              <tr>
+                <th scope="row">Break</th>
+                <td>
+                  <time datetime="11:00">11am</time>-<time datetime="12:00">12pm</time>
+                </td>
+                <td>Eat Lunch</td>
+              </tr>
+              <tr>
+                <th>Afternoon</th>
+                <td>
+                  <time datetime="12:00">12pm</time>-<time datetime="17:00">5pm</time>
+                </td>
+                <td>Study for other courses</td>
+              </tr>
+              <tr>
+                <th scope="row">Evening</th>
+                <td rowspan="2">All Other Times</td>
+                <td>Free Time</td>
+              </tr>
+              <tr>
+                <th scope="row">Night</th>
+                <td>Sleep</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">
+                  And that's what I do every day, 5 days a week. Just eat, sleep, code...and recharge!
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+          <br>
+        </section>
+      </article>
 
-      <!-- TODO: Add more places-->
-      <h3>Places I want to avoid.</h3>
-      <dl>
-        <dt>North Pole</dt>
-        <dd>I hear this is <strong>cold</strong>!</dd>
+      <hr>
 
-        <dt>South Pole</dt>
-        <dd>This is also cold.</dd>
+      <article id="vacation">
+        <h2>I Am also Planning a Vacation</h2>
+        <p>
+          I've been working really hard and I <em>really need a getaway.</em>
+        </p>
+        <p>
+          I live in <abbr title="México">MX.</abbr>, so I want to visit a beach.
+        </p>
 
-        <dt>Mountain Tops</dt>
-        <dd>These are also cold!</dd>
-      </dl>
-    </section>
+        <!-- TODO: Add more places-->
+        <section>
+          <h3>Places I'd like to visit.</h3>
+          <ul>
+            <li>
+              <p>I've heard they have good beaches in the Caribbean.</p>
+              <figure>
+                <img
+                  src="./img/caribbean.jpg"
+                  alt="A caribbean image"
+                  title="This is a caribbean beach"
+                  width="400"
+                  height="225"
+                  loading="lazy"
+              >
+                <figcaption>Caribbean Beach Getaway</figcaption>
+              </figure>
+            </li>
+            <li>
+              <p>I've heard good things about going here:</p>
+              <address>
+                This is margareit island in Cancun. <br>
+                Margaretita 3400, <br>
+                Jalisco, Zapopan. <br>
+              </address>
+              <figure>
+                <img
+                  src="./img/vacation.jpg"
+                  alt="Cancun"
+                  title="This is a Cancun image"
+                  width="400"
+                  height="267"
+                  loading="lazy"
+              >
+                <figcaption>A Caribbean Vacation Image</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </section>
+        <!-- TODO: Add more places-->
+        <section>
+          <h3>Places I want to avoid.</h3>
+          <dl>
+            <dt>North Pole</dt>
+            <dd>I hear this is <strong>cold</strong>!</dd>
 
-    <hr />
+            <dt>South Pole</dt>
+            <dd>This is also cold.</dd>
 
-    &lt;&lt;&lt; &copy; <a href="about.html">Juanpablo SG</a> &gt;&gt;&gt;
-    <p><a href="#">Back to top</a></p>
+            <dt>Mountain Tops</dt>
+            <dd>These are also cold!</dd>
+          </dl>
+        </section>
+      </article>
+    </main>
+
+    <hr>
+
+    <footer>
+      <p>
+        &lt;&lt;&lt; &copy; <a href="about.html">Juanpablo SG</a> &gt;&gt;&gt;
+      </p>
+      <p>
+        <a href="#">Back to top</a>
+      </p>
+    </footer>
   </body>
 </html>
